@@ -1,0 +1,4 @@
+2026-05-19 19:01:02,807 | INFO | Running in MOCK MODE
+2026-05-19 19:01:02,807 | INFO | Order successful | OrderID=123456789
+2026-05-19 19:01:05,680 | INFO | Running in MOCK MODE
+2026-05-19 19:01:05,680 | INFO | Order successful | OrderID=123456789
